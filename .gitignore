@@ -1,0 +1,11 @@
+.vs/
+.work/
+**/bin/
+**/obj/
+*.user
+/HanziQuest/
+/HanziQuest-Windows-x64.zip
+
+/HanziQuest-*.msi
+/HanziQuest-*.zip
+/SHA256SUMS.txt

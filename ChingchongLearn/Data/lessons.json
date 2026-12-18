@@ -1,0 +1,1010 @@
+[
+  {
+    "Id": 1,
+    "Title": "Làm quen với Pinyin",
+    "Art": 4,
+    "Goal": "Đọc âm đầu, vần và dấu thanh",
+    "Intro": "Tiếng Trung phổ thông có hệ phiên âm gọi là Pinyin. Ở nǐ, n là âm đầu, i là vần, dấu ˇ chỉ thanh 3. Hãy nghe rồi đọc theo từng thẻ. Chữ to là chữ Hán giản thể, dòng bên dưới là cách đọc.",
+    "Translation": "Xin chào!",
+    "Reading": "Nǐ hǎo!",
+    "Tip": "Ghép 你 (bạn) với 好 (tốt) để chào một người. Khi đọc liền hai thanh 3, âm đầu nghe gần như ní.",
+    "Question": "Nǐ có âm đầu nào?",
+    "Options": [
+      "n",
+      "i",
+      "ǐ",
+      "h"
+    ],
+    "Parts": [
+      "你",
+      "好"
+    ],
+    "Words": [
+      {
+        "Hanzi": "你",
+        "Pinyin": "nǐ",
+        "Meaning": "Bạn"
+      },
+      {
+        "Hanzi": "好",
+        "Pinyin": "hǎo",
+        "Meaning": "Tốt"
+      },
+      {
+        "Hanzi": "你好",
+        "Pinyin": "nǐ hǎo",
+        "Meaning": "Xin chào"
+      },
+      {
+        "Hanzi": "我",
+        "Pinyin": "wǒ",
+        "Meaning": "Tôi"
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "Title": "Bốn thanh điệu",
+    "Art": 6,
+    "Goal": "Nghe cao độ để phân biệt nghĩa",
+    "Intro": "Cùng một âm ma, đổi hướng giọng là đổi nghĩa. Hãy đưa tay theo đường cao độ và nhại lại. Ngoài bốn thanh chính còn có thanh nhẹ, đọc ngắn, không viết dấu như âm thứ hai trong māma (mẹ).",
+    "Translation": "Mẹ mắng ngựa.",
+    "Reading": "Mā mà mǎ.",
+    "Tip": "Mẹ là người làm hành động, mắng là hành động, ngựa là đối tượng. Hãy nghe kỹ ba cao độ khác nhau.",
+    "Question": "Thanh nào đi từ cao xuống thấp?",
+    "Options": [
+      "Thanh 4",
+      "Thanh 1",
+      "Thanh 2",
+      "Thanh 3"
+    ],
+    "Parts": [
+      "妈",
+      "骂",
+      "马"
+    ],
+    "Words": [
+      {
+        "Hanzi": "妈",
+        "Pinyin": "mā",
+        "Meaning": "Mẹ"
+      },
+      {
+        "Hanzi": "麻",
+        "Pinyin": "má",
+        "Meaning": "Cây gai"
+      },
+      {
+        "Hanzi": "马",
+        "Pinyin": "mǎ",
+        "Meaning": "Ngựa"
+      },
+      {
+        "Hanzi": "骂",
+        "Pinyin": "mà",
+        "Meaning": "Mắng"
+      }
+    ]
+  },
+  {
+    "Id": 3,
+    "Title": "Âm môi b, p, m, f",
+    "Art": 5,
+    "Goal": "Cảm nhận luồng hơi khi phát âm",
+    "Intro": "Khép môi rồi mở nhanh khi đọc b và p. Đặt tờ giấy trước miệng, đọc bā rồi pā. Tờ giấy sẽ lay động mạnh hơn ở p. Với m, để hơi qua mũi. Với f, chạm nhẹ răng trên vào môi dưới.",
+    "Translation": "Tám mét",
+    "Reading": "Bā mǐ",
+    "Tip": "米 là gạo, còn sau số đếm có thể là mét. Đặt số 八 trước đơn vị 米.",
+    "Question": "Âm nào bật hơi mạnh hơn b?",
+    "Options": [
+      "p",
+      "m",
+      "f",
+      "b"
+    ],
+    "Parts": [
+      "八",
+      "米"
+    ],
+    "Words": [
+      {
+        "Hanzi": "八",
+        "Pinyin": "bā",
+        "Meaning": "Tám",
+        "Hint": "Đọc b với ít hơi. Giữ a cao và đều, đọc liền bā. Chữ 八 mở sang hai bên."
+      },
+      {
+        "Hanzi": "趴",
+        "Pinyin": "pā",
+        "Meaning": "Nằm sấp",
+        "Hint": "Đặt tờ giấy trước môi. Đọc pā để luồng hơi đẩy giấy, rồi đối chiếu với bā."
+      },
+      {
+        "Hanzi": "米",
+        "Pinyin": "mǐ",
+        "Meaning": "Gạo, mét",
+        "Hint": "Khép hai môi, cho hơi qua mũi. Mở ra thành i, hạ thấp giọng theo thanh 3."
+      },
+      {
+        "Hanzi": "飞",
+        "Pinyin": "fēi",
+        "Meaning": "Bay",
+        "Hint": "Chạm răng trên vào môi dưới, thổi nhẹ. Trượt từ e sang i trong vần ei."
+      }
+    ]
+  },
+  {
+    "Id": 4,
+    "Title": "Đầu lưỡi d, t, n, l",
+    "Art": 5,
+    "Goal": "Phân biệt d với t và n với l",
+    "Intro": "Chạm đầu lưỡi vào vùng lợi phía sau răng trên. D bật nhẹ, t bật mạnh. Với n, hơi đi qua mũi. Với l, hơi đi dọc hai bên lưỡi. Chú ý vần iu trong liù là dạng viết gọn của iou.",
+    "Translation": "Sáu con bò",
+    "Reading": "Liù tóu niú",
+    "Tip": "头 (tóu) là lượng từ cho gia súc lớn. Công thức là số + lượng từ + danh từ.",
+    "Question": "Âm nào để hơi qua mũi?",
+    "Options": [
+      "n",
+      "t",
+      "l",
+      "d"
+    ],
+    "Parts": [
+      "六",
+      "头",
+      "牛"
+    ],
+    "Words": [
+      {
+        "Hanzi": "大",
+        "Pinyin": "dà",
+        "Meaning": "Lớn",
+        "Hint": "Chạm đầu lưỡi sau răng trên rồi thả nhẹ. Đọc dà với thanh 4 đi xuống nhanh."
+      },
+      {
+        "Hanzi": "他",
+        "Pinyin": "tā",
+        "Meaning": "Anh ấy",
+        "Hint": "Bật mạnh đầu lưỡi, giữ a cao đều. Cùng âm tā còn có 她 (cô ấy)."
+      },
+      {
+        "Hanzi": "牛",
+        "Pinyin": "niú",
+        "Meaning": "Bò",
+        "Hint": "Để hơi qua mũi rồi lướt từ i sang u. Thanh 2 đi lên ở phần cuối niú."
+      },
+      {
+        "Hanzi": "六",
+        "Pinyin": "liù",
+        "Meaning": "Sáu",
+        "Hint": "Luồng hơi đi hai bên lưỡi. Trong vần iu, dấu thanh viết trên u."
+      }
+    ]
+  },
+  {
+    "Id": 5,
+    "Title": "Gốc lưỡi g, k, h",
+    "Art": 5,
+    "Goal": "Nghe âm phía sau khoang miệng",
+    "Intro": "Nâng phần sau của lưỡi về phía ngạc mềm. Thả nhẹ để đọc g hoặc bật hơi mạnh để đọc k. Với h, giữ một khe cho hơi ma sát đi qua. Nghe lần lượt gē, kē, hē.",
+    "Translation": "Anh trai uống nước.",
+    "Reading": "Gē hē shuǐ.",
+    "Tip": "水 (shuǐ) là nước. Đặt động từ 喝 sau người thực hiện và trước đồ uống.",
+    "Question": "Âm bật hơi trong cặp g và k là gì?",
+    "Options": [
+      "k",
+      "g",
+      "h",
+      "m"
+    ],
+    "Parts": [
+      "哥",
+      "喝",
+      "水"
+    ],
+    "Words": [
+      {
+        "Hanzi": "哥",
+        "Pinyin": "gē",
+        "Meaning": "Anh trai",
+        "Hint": "Âm g không bật hơi mạnh. Chữ 哥 lặp lại trong 哥哥 (gēge), âm sau đọc nhẹ."
+      },
+      {
+        "Hanzi": "科",
+        "Pinyin": "kē",
+        "Meaning": "Môn học",
+        "Hint": "Bật hơi khi đọc k. Đối chiếu gē và kē trong cùng thanh 1."
+      },
+      {
+        "Hanzi": "喝",
+        "Pinyin": "hē",
+        "Meaning": "Uống",
+        "Hint": "Thử hē với luồng hơi ở phía sau miệng. Bộ 口 bên trái gợi hoạt động của miệng."
+      },
+      {
+        "Hanzi": "狗",
+        "Pinyin": "gǒu",
+        "Meaning": "Chó",
+        "Hint": "Đọc liền g với vần ou. Bộ 犭 bên trái thường gặp trong tên con vật."
+      }
+    ]
+  },
+  {
+    "Id": 6,
+    "Title": "Mặt lưỡi j, q, x",
+    "Art": 5,
+    "Goal": "Luyện j, q, x và vần ü",
+    "Intro": "Đặt đầu lưỡi gần mặt sau răng dưới, nâng phần trước của lưỡi. J bật nhẹ, q bật mạnh, x để hơi đi qua khe hẹp. Để đọc ü, giữ lưỡi như khi đọc i rồi tròn môi. Sau j, q, x và y, ü viết thành u.",
+    "Translation": "Bảy con cá",
+    "Reading": "Qī tiáo yú",
+    "Tip": "条 (tiáo) là lượng từ hay dùng cho vật dài và cá. Trong 鱼 (yú), u được đọc là ü.",
+    "Question": "Âm nào bật hơi mạnh trong j, q?",
+    "Options": [
+      "q",
+      "j",
+      "x",
+      "y"
+    ],
+    "Parts": [
+      "七",
+      "条",
+      "鱼"
+    ],
+    "Words": [
+      {
+        "Hanzi": "鸡",
+        "Pinyin": "jī",
+        "Meaning": "Gà",
+        "Hint": "Giữ đầu lưỡi ở răng dưới. Đọc jī nhẹ, ít hơi. Bên phải 鸟 nghĩa là chim."
+      },
+      {
+        "Hanzi": "七",
+        "Pinyin": "qī",
+        "Meaning": "Bảy",
+        "Hint": "So với jī, âm q của qī bật hơi mạnh hơn. Đừng đọc theo tên chữ q tiếng Việt."
+      },
+      {
+        "Hanzi": "西",
+        "Pinyin": "xī",
+        "Meaning": "Phía tây",
+        "Hint": "Đọc dài âm x trước khi ghép với i. Giữ giọng cao và đều."
+      },
+      {
+        "Hanzi": "鱼",
+        "Pinyin": "yú",
+        "Meaning": "Cá",
+        "Hint": "Thử nói i, giữ nguyên lưỡi và từ từ tròn môi. Đó là nguyên âm trong yú."
+      }
+    ]
+  },
+  {
+    "Id": 7,
+    "Title": "Âm z, c, s",
+    "Art": 5,
+    "Goal": "Giữ lưỡi phía trước khi đọc",
+    "Intro": "Đặt đầu lưỡi sát mặt sau răng dưới. Đọc z với ít hơi, c với nhiều hơi. Với s, cho hơi rít qua khe nhỏ. Chữ i trong sì khác với i trong mǐ, hãy nhại theo mẫu.",
+    "Translation": "Ba cây cỏ",
+    "Reading": "Sān kē cǎo",
+    "Tip": "棵 (kē) đứng giữa số và danh từ chỉ cây. Khi gõ Pinyin, gõ san ke cao rồi chọn đúng chữ.",
+    "Question": "Âm nào bật hơi mạnh hơn z?",
+    "Options": [
+      "c",
+      "s",
+      "z",
+      "n"
+    ],
+    "Parts": [
+      "三",
+      "棵",
+      "草"
+    ],
+    "Words": [
+      {
+        "Hanzi": "早",
+        "Pinyin": "zǎo",
+        "Meaning": "Sớm",
+        "Hint": "Giữ đầu lưỡi về trước, không cong ra sau như zh. 早 còn có thể dùng để chào buổi sáng."
+      },
+      {
+        "Hanzi": "草",
+        "Pinyin": "cǎo",
+        "Meaning": "Cỏ",
+        "Hint": "Bật hơi mạnh với c. Phần 艹 trên đầu thường gợi cây cỏ."
+      },
+      {
+        "Hanzi": "三",
+        "Pinyin": "sān",
+        "Meaning": "Ba",
+        "Hint": "Ba nét ngang, viết từ trên xuống. Kết thúc âm san ở n, không phải ng."
+      },
+      {
+        "Hanzi": "四",
+        "Pinyin": "sì",
+        "Meaning": "Bốn",
+        "Hint": "Đối chiếu sì và shí. Sì đi xuống, đầu lưỡi ở phía trước."
+      }
+    ]
+  },
+  {
+    "Id": 8,
+    "Title": "Âm zh, ch, sh, r",
+    "Art": 5,
+    "Goal": "Phân biệt z và zh, s và sh",
+    "Intro": "Nhấc đầu lưỡi hơi cong về sau, giữ lỏng hàm. Zh bật nhẹ, ch bật mạnh. Sh là âm xát. Khi đọc r, thêm rung ở cổ họng. Đọc đối chiếu 四 sì (bốn) và 十 shí (mười).",
+    "Translation": "Mười người",
+    "Reading": "Shí ge rén",
+    "Tip": "个 (ge) là lượng từ phổ biến. Giữa 十 và 人 có thể dùng 个, đọc nhẹ.",
+    "Question": "Trong cặp sì và shí, đâu là mười?",
+    "Options": [
+      "shí",
+      "sì",
+      "sān",
+      "chá"
+    ],
+    "Parts": [
+      "十",
+      "个",
+      "人"
+    ],
+    "Words": [
+      {
+        "Hanzi": "找",
+        "Pinyin": "zhǎo",
+        "Meaning": "Tìm",
+        "Hint": "Nhấc đầu lưỡi ra sau một chút khi đọc zh. Đối chiếu với zǎo (sớm)."
+      },
+      {
+        "Hanzi": "茶",
+        "Pinyin": "chá",
+        "Meaning": "Trà",
+        "Hint": "Cong nhẹ đầu lưỡi và bật hơi. Phần 艹 trên đầu gợi lá cây."
+      },
+      {
+        "Hanzi": "十",
+        "Pinyin": "shí",
+        "Meaning": "Mười",
+        "Hint": "Giữ lưỡi hơi cong rồi nâng giọng. Khi viết 十, ngang trước, sổ sau."
+      },
+      {
+        "Hanzi": "人",
+        "Pinyin": "rén",
+        "Meaning": "Người",
+        "Hint": "Âm r có tiếng rung ở cổ họng. Đọc rén, khép vần en bằng đầu lưỡi."
+      }
+    ]
+  },
+  {
+    "Id": 9,
+    "Title": "Ghép số từ 0 đến 99",
+    "Art": 11,
+    "Goal": "Tạo số có hai chữ số",
+    "Intro": "Ôn lại 三 四 六 七 八 十. Với 11–19, đọc 十 rồi đến hàng đơn vị. Từ 20, đọc hàng chục trước 十. Ví dụ 三十二 là 3 chục và 2 đơn vị. Số 20 dừng ở 二十.",
+    "Translation": "Hai mươi mốt",
+    "Reading": "Èrshíyī",
+    "Tip": "二十 là hai chục, thêm 一 ở cuối thành 21. Hãy thử tự đếm từ 21 đến 29.",
+    "Question": "三十二 là bao nhiêu?",
+    "Options": [
+      "32",
+      "23",
+      "302",
+      "13"
+    ],
+    "Parts": [
+      "二",
+      "十",
+      "一"
+    ],
+    "Words": [
+      {
+        "Hanzi": "一",
+        "Pinyin": "yī",
+        "Meaning": "Một",
+        "Hint": "Một nét ngang từ trái sang phải. Khi đếm từng số, 一 đọc yī."
+      },
+      {
+        "Hanzi": "二",
+        "Pinyin": "èr",
+        "Meaning": "Hai",
+        "Hint": "Nét ngang trên ngắn hơn nét ngang dưới. So sánh 二十 (20) và 十二 (12)."
+      },
+      {
+        "Hanzi": "五",
+        "Pinyin": "wǔ",
+        "Meaning": "Năm",
+        "Hint": "Đọc wǔ với môi tròn. 十五 là mười lăm, 五十 là năm mươi."
+      },
+      {
+        "Hanzi": "九",
+        "Pinyin": "jiǔ",
+        "Meaning": "Chín",
+        "Hint": "Lướt nhanh từ i qua o đến u. 九十 là chín mươi."
+      },
+      {
+        "Hanzi": "零",
+        "Pinyin": "líng",
+        "Meaning": "Số không",
+        "Hint": "Kết thúc líng ở phần sau của lưỡi. So sánh với lín (rừng thưa) có đuôi n."
+      }
+    ]
+  },
+  {
+    "Id": 10,
+    "Title": "Biến điệu khi nói",
+    "Art": 6,
+    "Goal": "Đọc tự nhiên khi ghép âm tiết",
+    "Intro": "Trước thanh 3 khác, thanh 3 đầu đọc như thanh 2. Trước thanh 4, 不 đổi từ bù thành bú. 一 đọc yí trước thanh 4, yì trước thanh 1, 2, 3. 个 vốn là gè, thường đọc nhẹ trong 一个.",
+    "Translation": "Không phải",
+    "Reading": "Bú shì",
+    "Tip": "是 đọc shì (thanh 4) nên 不 đổi thành bú. Pinyin ở bài này ghi cả cách đọc biến điệu của 不 và 一.",
+    "Question": "Trong 不是, 不 được đọc thế nào?",
+    "Options": [
+      "bú",
+      "bù",
+      "bǔ",
+      "bū"
+    ],
+    "Parts": [
+      "不",
+      "是"
+    ],
+    "Words": [
+      {
+        "Hanzi": "不是",
+        "Pinyin": "bú shì",
+        "Meaning": "Không phải",
+        "Hint": "Trước shì thanh 4, âm bù chuyển thành bú. Hãy nghe cả cụm."
+      },
+      {
+        "Hanzi": "不",
+        "Pinyin": "bù",
+        "Meaning": "Không",
+        "Hint": "Khi đọc riêng hoặc đứng trước thanh 1, 2, 3, dùng bù. Ví dụ 不好 (bù hǎo)."
+      },
+      {
+        "Hanzi": "很好",
+        "Pinyin": "hěn hǎo",
+        "Meaning": "Rất tốt",
+        "Hint": "Hai thanh 3 liền nhau. Khi nói, hěn nghe gần như hén. Không cần thêm 是 trong 我很好."
+      },
+      {
+        "Hanzi": "一个",
+        "Pinyin": "yí ge",
+        "Meaning": "Một cái",
+        "Hint": "个 thường đọc nhẹ. Do thanh gốc là gè nên 一 trong 一个 đọc yí."
+      }
+    ]
+  },
+  {
+    "Id": 11,
+    "Title": "Bí mật chữ Hán",
+    "Art": 7,
+    "Goal": "Tìm thành phần quen trong chữ",
+    "Intro": "App dùng chữ giản thể như 学 thay cho 學. Chữ được tạo từ nét ngang, sổ, phẩy, mác, chấm… Thường viết trên trước dưới sau, trái trước phải sau. Bộ thủ giúp tra chữ và đôi khi gợi nghĩa. Mở Luyện viết để đi từng nét.",
+    "Translation": "Một cánh rừng",
+    "Reading": "Yí piàn sēnlín",
+    "Tip": "片 (piàn) chỉ một vùng rộng. Nhìn 木 trong 林 và 森 để liên tưởng tới nhiều cây.",
+    "Question": "Chữ 林 gồm mấy thành phần 木?",
+    "Options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "Parts": [
+      "一",
+      "片",
+      "森林"
+    ],
+    "Words": [
+      {
+        "Hanzi": "木",
+        "Pinyin": "mù",
+        "Meaning": "Cây, gỗ",
+        "Hint": "Nét ngang rồi nét sổ, sau đó phẩy trái và mác phải. Mở mục Luyện viết để thử."
+      },
+      {
+        "Hanzi": "林",
+        "Pinyin": "lín",
+        "Meaning": "Rừng thưa",
+        "Hint": "Hai cây 木 đứng cạnh nhau tạo thành 林. Khi viết, hoàn thành bên trái trước."
+      },
+      {
+        "Hanzi": "森",
+        "Pinyin": "sēn",
+        "Meaning": "Rậm rạp",
+        "Hint": "Một 木 ở trên và hai 木 phía dưới. Hãy thử đếm cả ba cây."
+      },
+      {
+        "Hanzi": "森林",
+        "Pinyin": "sēnlín",
+        "Meaning": "Rừng",
+        "Hint": "Ghép 森 và 林 thành từ chỉ khu rừng. Cả hai chữ đều chứa thành phần 木."
+      }
+    ]
+  },
+  {
+    "Id": 12,
+    "Title": "Gặp gỡ đầu tiên",
+    "Art": 8,
+    "Goal": "Đáp lời lịch sự trong hội thoại",
+    "Intro": "Gặp bạn mới, hãy chào 你好. Khi được giúp, nói 谢谢 và đáp lại bằng 不客气. Nếu vô tình va vào ai, hãy nói 对不起. Người kia có thể trả lời 没关系. Lúc chia tay, dùng 再见.",
+    "Translation": "Đừng khách sáo.",
+    "Reading": "Bú kèqi.",
+    "Tip": "客气 nghĩa là khách sáo. Đặt 不 phía trước để đáp lời cảm ơn một cách thân thiện.",
+    "Question": "Bạn vừa được cảm ơn. Bạn đáp gì?",
+    "Options": [
+      "不客气",
+      "对不起",
+      "再见",
+      "没关系"
+    ],
+    "Parts": [
+      "不",
+      "客气"
+    ],
+    "Words": [
+      {
+        "Hanzi": "谢谢",
+        "Pinyin": "xièxie",
+        "Meaning": "Cảm ơn",
+        "Hint": "Âm xiè đầu đi xuống rõ, âm xie thứ hai nhẹ và ngắn hơn."
+      },
+      {
+        "Hanzi": "再见",
+        "Pinyin": "zàijiàn",
+        "Meaning": "Tạm biệt",
+        "Hint": "Ghép 再 (lại) và 见 (gặp) thành lời chia tay."
+      },
+      {
+        "Hanzi": "不客气",
+        "Pinyin": "bú kèqi",
+        "Meaning": "Đừng khách sáo",
+        "Hint": "Khi nghe 谢谢, bạn có thể đáp 不客气. Âm cuối qi đọc nhẹ."
+      },
+      {
+        "Hanzi": "对不起",
+        "Pinyin": "duìbuqǐ",
+        "Meaning": "Xin lỗi",
+        "Hint": "Dùng khi muốn xin lỗi. Hãy nhại lại cả cụm, giữ âm bu ở giữa thật ngắn."
+      },
+      {
+        "Hanzi": "没关系",
+        "Pinyin": "méi guānxi",
+        "Meaning": "Không sao",
+        "Hint": "Lời đáp khi ai đó xin lỗi. Âm xi cuối đọc nhẹ."
+      }
+    ]
+  },
+  {
+    "Id": 13,
+    "Title": "Bạn tên là gì?",
+    "Art": 14,
+    "Goal": "Hỏi tên và tự giới thiệu",
+    "Intro": "Khi hỏi tên, giữ nguyên trật tự câu rồi đặt 什么 vào vị trí cần biết. Bạn có thể trả lời 我叫小明 (Wǒ jiào Xiǎomíng) rồi thay 小明 bằng tên mình.",
+    "Translation": "Bạn tên là gì?",
+    "Reading": "Nǐ jiào shénme míngzi?",
+    "Tip": "叫 ở đây mang nghĩa tên là. 什么 bổ nghĩa cho 名字 nên đứng ngay trước 名字.",
+    "Question": "Đáp lại 你叫什么名字？",
+    "Options": [
+      "我叫小明",
+      "没关系",
+      "谢谢",
+      "再见"
+    ],
+    "Parts": [
+      "你",
+      "叫",
+      "什么",
+      "名字"
+    ],
+    "Words": [
+      {
+        "Hanzi": "叫",
+        "Pinyin": "jiào",
+        "Meaning": "Tên là",
+        "Hint": "Dùng 我叫… để nói tên. Thử nói tên mình sau 叫."
+      },
+      {
+        "Hanzi": "什么",
+        "Pinyin": "shénme",
+        "Meaning": "Gì",
+        "Hint": "什么 đứng ở chỗ thông tin còn thiếu. Không thêm 吗 vào cuối câu hỏi này."
+      },
+      {
+        "Hanzi": "名字",
+        "Pinyin": "míngzi",
+        "Meaning": "Tên",
+        "Hint": "名字 gồm 名 và 字, âm zi thứ hai nhẹ hơn. Ghép 什么名字 để hỏi tên."
+      },
+      {
+        "Hanzi": "小明",
+        "Pinyin": "Xiǎomíng",
+        "Meaning": "Tiểu Minh",
+        "Hint": "小 là nhỏ. Người quen cũng có thể gọi một người trẻ bằng 小 kèm họ."
+      }
+    ]
+  },
+  {
+    "Id": 14,
+    "Title": "Trong lớp học",
+    "Art": 4,
+    "Goal": "Hỏi và đáp với 是 và 吗",
+    "Intro": "Đặt 是 giữa người và danh từ chỉ vai trò. Thêm 吗 cuối câu để hỏi đúng hay không. Có thể đáp 我是学生 hoặc 我不是学生. Khi miêu tả bằng tính từ, dùng 我很好, bỏ 是.",
+    "Translation": "Bạn là học sinh phải không?",
+    "Reading": "Nǐ shì xuésheng ma?",
+    "Tip": "Giữ nguyên câu kể 你是学生 rồi đặt 吗 ở cuối. 吗 là thanh nhẹ.",
+    "Question": "Chọn câu tự giới thiệu là giáo viên.",
+    "Options": [
+      "我是老师",
+      "我是学生",
+      "我很好",
+      "你是老师吗"
+    ],
+    "Parts": [
+      "你",
+      "是",
+      "学生",
+      "吗"
+    ],
+    "Words": [
+      {
+        "Hanzi": "是",
+        "Pinyin": "shì",
+        "Meaning": "Là",
+        "Hint": "Dùng 是 để nối người với vai trò. Đổi thành 不是 để phủ định."
+      },
+      {
+        "Hanzi": "学生",
+        "Pinyin": "xuésheng",
+        "Meaning": "Học sinh",
+        "Hint": "学 gợi việc học, 生 ở đây chỉ người học. Đọc âm sheng nhẹ."
+      },
+      {
+        "Hanzi": "老师",
+        "Pinyin": "lǎoshī",
+        "Meaning": "Giáo viên",
+        "Hint": "Gọi thầy hoặc cô bằng họ rồi thêm 老师. Ví dụ 王老师 (Wáng lǎoshī)."
+      },
+      {
+        "Hanzi": "吗",
+        "Pinyin": "ma",
+        "Meaning": "Trợ từ hỏi",
+        "Hint": "Đặt 吗 cuối câu kể để tạo câu hỏi có hoặc không. Nghe âm nhẹ ở cuối câu mẫu."
+      },
+      {
+        "Hanzi": "她",
+        "Pinyin": "tā",
+        "Meaning": "Cô ấy",
+        "Hint": "Cùng cách đọc với 他. Phần 女 bên trái giúp nhận ra đại từ chỉ nữ."
+      }
+    ]
+  },
+  {
+    "Id": 15,
+    "Title": "Gia đình của tôi",
+    "Art": 0,
+    "Goal": "Giới thiệu người thân với 有",
+    "Intro": "Dùng 有 sau người sở hữu. 我有一个妹妹 nghĩa là tôi có một em gái. Khi phủ định, dùng 没有 (méiyǒu). Trong các từ lặp như 爸爸, âm thứ hai thường rất nhẹ.",
+    "Translation": "Tôi có một em gái.",
+    "Reading": "Wǒ yǒu yí ge mèimei.",
+    "Tip": "Đặt 一个 trước 妹妹. Đọc âm thứ hai của 妹妹 nhẹ hơn âm đầu.",
+    "Question": "Muốn nói không có, chọn từ nào?",
+    "Options": [
+      "没有",
+      "不是",
+      "很好",
+      "谢谢"
+    ],
+    "Parts": [
+      "我",
+      "有",
+      "一个",
+      "妹妹"
+    ],
+    "Words": [
+      {
+        "Hanzi": "爸爸",
+        "Pinyin": "bàba",
+        "Meaning": "Bố",
+        "Hint": "Âm bà đầu hạ giọng, âm ba sau đọc nhẹ. Khi xưng hô có thể gọi ngắn là 爸."
+      },
+      {
+        "Hanzi": "妈妈",
+        "Pinyin": "māma",
+        "Meaning": "Mẹ",
+        "Hint": "Âm mā đầu cao và đều, âm ma thứ hai ngắn. So sánh với 马 (mǎ), con ngựa."
+      },
+      {
+        "Hanzi": "家",
+        "Pinyin": "jiā",
+        "Meaning": "Nhà",
+        "Hint": "家 có thể chỉ nhà hoặc gia đình. 我家 là nhà tôi."
+      },
+      {
+        "Hanzi": "有",
+        "Pinyin": "yǒu",
+        "Meaning": "Có",
+        "Hint": "Muốn diễn tả không có, dùng 没有, tránh ghép 不 với 有."
+      },
+      {
+        "Hanzi": "妹妹",
+        "Pinyin": "mèimei",
+        "Meaning": "Em gái",
+        "Hint": "Âm đầu mèi mang thanh 4, âm sau đọc nhẹ. Đây là em gái, không phải chị gái."
+      }
+    ]
+  },
+  {
+    "Id": 16,
+    "Title": "Gọi món ở quán",
+    "Art": 12,
+    "Goal": "Nói điều mình muốn",
+    "Intro": "Đặt 想 trước việc muốn làm. Đồ ăn đi với 吃, đồ uống đi với 喝. Để thay món, giữ nguyên 我想吃 và đổi phần sau thành món bạn muốn.",
+    "Translation": "Tôi muốn uống nước.",
+    "Reading": "Wǒ xiǎng hē shuǐ.",
+    "Tip": "想 đi trước 喝. Nước là thứ được uống nên 水 đứng sau cùng.",
+    "Question": "Bạn muốn ăn cơm. Chọn câu phù hợp.",
+    "Options": [
+      "我想吃米饭",
+      "我想喝水",
+      "我想喝茶",
+      "我想吃苹果"
+    ],
+    "Parts": [
+      "我",
+      "想",
+      "喝",
+      "水"
+    ],
+    "Words": [
+      {
+        "Hanzi": "想",
+        "Pinyin": "xiǎng",
+        "Meaning": "Muốn",
+        "Hint": "Đặt 想 ngay trước động từ, chẳng hạn 想吃 (muốn ăn)."
+      },
+      {
+        "Hanzi": "吃",
+        "Pinyin": "chī",
+        "Meaning": "Ăn",
+        "Hint": "Chữ 吃 có 口 (miệng) bên trái. Thử ghép với 苹果."
+      },
+      {
+        "Hanzi": "水",
+        "Pinyin": "shuǐ",
+        "Meaning": "Nước",
+        "Hint": "Tròn môi nhẹ khi chuyển qua vần ui. Trong ui, dấu thanh đặt trên i."
+      },
+      {
+        "Hanzi": "米饭",
+        "Pinyin": "mǐfàn",
+        "Meaning": "Cơm",
+        "Hint": "米 là gạo. Ghép với 饭 thành cơm đã nấu."
+      },
+      {
+        "Hanzi": "苹果",
+        "Pinyin": "píngguǒ",
+        "Meaning": "Táo",
+        "Hint": "Quả táo có chữ 果, nghĩa là quả. Thử nói 我想吃苹果."
+      }
+    ]
+  },
+  {
+    "Id": 17,
+    "Title": "Hôm nay là thứ mấy?",
+    "Art": 2,
+    "Goal": "Hỏi về ngày trong tuần",
+    "Intro": "星期 đi với các số từ 一 đến 六 cho thứ Hai đến thứ Bảy. Chủ nhật là 星期日. Ví dụ 星期三 là thứ Tư. Thay số bằng 几 để hỏi ngày.",
+    "Translation": "Hôm nay là thứ mấy?",
+    "Reading": "Jīntiān xīngqī jǐ?",
+    "Tip": "Đặt 今天 ở đầu câu rồi hỏi 星期几. Thay 今天 bằng 明天 để hỏi về ngày mai.",
+    "Question": "星期五 tương ứng với ngày nào?",
+    "Options": [
+      "Thứ Sáu",
+      "Thứ Năm",
+      "Thứ Tư",
+      "Thứ Bảy"
+    ],
+    "Parts": [
+      "今天",
+      "星期",
+      "几"
+    ],
+    "Words": [
+      {
+        "Hanzi": "今天",
+        "Pinyin": "jīntiān",
+        "Meaning": "Hôm nay",
+        "Hint": "天 có nghĩa là ngày trong cụm này. Đặt 今天 trước hoạt động diễn ra hôm nay."
+      },
+      {
+        "Hanzi": "明天",
+        "Pinyin": "míngtiān",
+        "Meaning": "Ngày mai",
+        "Hint": "明 ở đây chỉ ngày kế tiếp. So sánh với 今天 để nhớ mốc thời gian."
+      },
+      {
+        "Hanzi": "昨天",
+        "Pinyin": "zuótiān",
+        "Meaning": "Hôm qua",
+        "Hint": "Âm zuó mang thanh 2 đi lên. 昨 gợi thời gian đã qua."
+      },
+      {
+        "Hanzi": "星期",
+        "Pinyin": "xīngqī",
+        "Meaning": "Tuần",
+        "Hint": "星期一 là thứ Hai. Từ thứ Hai tới thứ Bảy, số sau 星期 nhỏ hơn số thứ trong tiếng Việt một đơn vị."
+      },
+      {
+        "Hanzi": "几",
+        "Pinyin": "jǐ",
+        "Meaning": "Mấy",
+        "Hint": "几 hỏi về số lượng hoặc con số. Trong 星期几, nó thay cho ngày cần hỏi."
+      }
+    ]
+  },
+  {
+    "Id": 18,
+    "Title": "Đi đâu thế?",
+    "Art": 13,
+    "Goal": "Phân biệt điểm đến và vị trí",
+    "Intro": "去 diễn tả đi tới, 在 diễn tả đang ở. So sánh 我去学校 (tôi đi đến trường) và 我在学校 (tôi đang ở trường). Thay nơi chốn bằng 哪儿 để hỏi.",
+    "Translation": "Bạn đi đâu?",
+    "Reading": "Nǐ qù nǎr?",
+    "Tip": "哪儿 đứng đúng vị trí của địa điểm. Bạn có thể đáp 我去商店.",
+    "Question": "Bạn đang ở trường. Bạn nói gì?",
+    "Options": [
+      "我在学校",
+      "我去学校",
+      "我在商店",
+      "你去哪儿"
+    ],
+    "Parts": [
+      "你",
+      "去",
+      "哪儿"
+    ],
+    "Words": [
+      {
+        "Hanzi": "去",
+        "Pinyin": "qù",
+        "Meaning": "Đi",
+        "Hint": "Viết qu nhưng đọc u như ü. Tròn môi và bật hơi mạnh khi bắt đầu qù."
+      },
+      {
+        "Hanzi": "学校",
+        "Pinyin": "xuéxiào",
+        "Meaning": "Trường học",
+        "Hint": "学 gợi việc học. Đặt 学校 sau 去 khi muốn nói đi học ở trường."
+      },
+      {
+        "Hanzi": "哪儿",
+        "Pinyin": "nǎr",
+        "Meaning": "Đâu",
+        "Hint": "哪儿 đọc gọn trong một âm tiết với âm cuối uốn lưỡi. Cũng có thể hỏi 哪里 (nǎlǐ)."
+      },
+      {
+        "Hanzi": "在",
+        "Pinyin": "zài",
+        "Meaning": "Ở",
+        "Hint": "Đặt 在 trước địa điểm để nói vị trí, ví dụ 在家 (ở nhà)."
+      },
+      {
+        "Hanzi": "商店",
+        "Pinyin": "shāngdiàn",
+        "Meaning": "Cửa hàng",
+        "Hint": "店 chỉ cửa hàng. Phân biệt 去商店 (đi tới cửa hàng) và 在商店 (ở cửa hàng)."
+      }
+    ]
+  },
+  {
+    "Id": 19,
+    "Title": "Mua sắm ở chợ",
+    "Art": 8,
+    "Goal": "Hỏi giá và nói số tiền",
+    "Intro": "Chỉ vào món đồ và nói 这个多少钱. Trong giao tiếp, 块 là cách nói thông dụng cho đơn vị tiền tệ 元. Ví dụ 三块 là ba tệ.",
+    "Translation": "Cái này bao nhiêu tiền?",
+    "Reading": "Zhège duōshao qián?",
+    "Tip": "Đặt món cần hỏi giá lên đầu rồi thêm 多少钱. Đáp bằng số tiền và đơn vị.",
+    "Question": "Người bán nói 十二块. Giá bao nhiêu?",
+    "Options": [
+      "12 tệ",
+      "20 tệ",
+      "2 tệ",
+      "10 tệ"
+    ],
+    "Parts": [
+      "这个",
+      "多少",
+      "钱"
+    ],
+    "Words": [
+      {
+        "Hanzi": "多少",
+        "Pinyin": "duōshao",
+        "Meaning": "Bao nhiêu",
+        "Hint": "多 là nhiều, 少 là ít. Đặt cạnh nhau tạo từ để hỏi số lượng."
+      },
+      {
+        "Hanzi": "钱",
+        "Pinyin": "qián",
+        "Meaning": "Tiền",
+        "Hint": "Phần 钅 gợi kim loại. Ghép 多少钱 để hỏi giá."
+      },
+      {
+        "Hanzi": "块",
+        "Pinyin": "kuài",
+        "Meaning": "Đồng (tiền)",
+        "Hint": "Trong khẩu ngữ, số tiền đi trước 块. 十块 là mười tệ."
+      },
+      {
+        "Hanzi": "这个",
+        "Pinyin": "zhège",
+        "Meaning": "Cái này",
+        "Hint": "这 chỉ vật ở gần. 个 là lượng từ, thường được đọc nhẹ trong cụm này."
+      },
+      {
+        "Hanzi": "买",
+        "Pinyin": "mǎi",
+        "Meaning": "Mua",
+        "Hint": "Đọc mǎi, thanh 3. Đổi sang thanh 4 thành 卖 (mài), nghĩa là bán."
+      }
+    ]
+  },
+  {
+    "Id": 20,
+    "Title": "Cùng sở thích",
+    "Art": 3,
+    "Goal": "Kể sở thích và tìm điểm chung",
+    "Intro": "Dùng 喜欢 trước danh từ hoặc hoạt động. 看书 là đọc sách, 看电影 là xem phim. Khi đồng tình, đặt 也 ngay sau chủ ngữ, trước 喜欢.",
+    "Translation": "Tôi cũng thích đọc sách.",
+    "Reading": "Wǒ yě xǐhuan kàn shū.",
+    "Tip": "也 đứng trước 喜欢. Thử thay 书 bằng 电影 để nói về phim.",
+    "Question": "Chọn câu có nghĩa là tôi thích xem phim.",
+    "Options": [
+      "我喜欢看电影",
+      "我喜欢看书",
+      "我买书",
+      "我去学校"
+    ],
+    "Parts": [
+      "我",
+      "也",
+      "喜欢",
+      "看",
+      "书"
+    ],
+    "Words": [
+      {
+        "Hanzi": "喜欢",
+        "Pinyin": "xǐhuan",
+        "Meaning": "Thích",
+        "Hint": "Âm huan thứ hai thường đọc nhẹ. Thử nói 喜欢 rồi thêm một hoạt động."
+      },
+      {
+        "Hanzi": "看",
+        "Pinyin": "kàn",
+        "Meaning": "Xem, đọc",
+        "Hint": "Tùy tân ngữ, 看 có thể là đọc hoặc xem. So sánh 看书 và 看电影."
+      },
+      {
+        "Hanzi": "书",
+        "Pinyin": "shū",
+        "Meaning": "Sách",
+        "Hint": "Giữ giọng cao và đều. Phân biệt 书 (shū, sách) với 树 (shù, cây)."
+      },
+      {
+        "Hanzi": "电影",
+        "Pinyin": "diànyǐng",
+        "Meaning": "Phim",
+        "Hint": "电 gợi điện, 影 gợi hình bóng. Ghép với 看 để diễn đạt xem phim."
+      },
+      {
+        "Hanzi": "也",
+        "Pinyin": "yě",
+        "Meaning": "Cũng",
+        "Hint": "Đặt 也 ngay sau chủ ngữ. 我也喜欢 nghĩa là tôi cũng thích."
+      }
+    ]
+  }
+]

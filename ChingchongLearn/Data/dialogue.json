@@ -1,0 +1,106 @@
+[
+  {
+    "Scene": "Gặp bạn mới",
+    "Line": "你好",
+    "Reading": "Nǐ hǎo!",
+    "Translation": "Xin chào!",
+    "Goal": "Chào lại bạn mới.",
+    "Options": [
+      "你好",
+      "再见",
+      "谢谢"
+    ],
+    "Note": "Khi gặp bạn cùng tuổi, đáp lại bằng 你好. 再见 dùng lúc chia tay."
+  },
+  {
+    "Scene": "Giới thiệu tên",
+    "Line": "你叫什么名字",
+    "Reading": "Nǐ jiào shénme míngzi?",
+    "Translation": "Bạn tên gì?",
+    "Goal": "Hãy giới thiệu mình là Tiểu Minh.",
+    "Options": [
+      "我叫小明",
+      "我是学生",
+      "我很好"
+    ],
+    "Note": "Đặt tên của bạn sau 叫. 是 dùng để giới thiệu vai trò."
+  },
+  {
+    "Scene": "Trong lớp",
+    "Line": "你是学生吗",
+    "Reading": "Nǐ shì xuésheng ma?",
+    "Translation": "Bạn là học sinh à?",
+    "Goal": "Xác nhận bạn là học sinh.",
+    "Options": [
+      "我是学生",
+      "我不是学生",
+      "我是老师"
+    ],
+    "Note": "Bỏ 吗 và đổi 你 thành 我 khi trả lời về chính mình."
+  },
+  {
+    "Scene": "Giờ nghỉ",
+    "Line": "你想喝什么",
+    "Reading": "Nǐ xiǎng hē shénme?",
+    "Translation": "Bạn muốn uống gì?",
+    "Goal": "Nói bạn muốn uống nước.",
+    "Options": [
+      "我想喝水",
+      "我想喝茶",
+      "我想吃米饭"
+    ],
+    "Note": "Đổi từ để hỏi 什么 thành 水. 喝 đi với đồ uống."
+  },
+  {
+    "Scene": "Giúp đỡ bạn",
+    "Line": "谢谢",
+    "Reading": "Xièxie!",
+    "Translation": "Cảm ơn!",
+    "Goal": "Đáp lời cảm ơn.",
+    "Options": [
+      "不客气",
+      "对不起",
+      "再见"
+    ],
+    "Note": "不客气 nghĩa là đừng khách sáo, thích hợp sau lời cảm ơn."
+  },
+  {
+    "Scene": "Sau giờ học",
+    "Line": "你去哪儿",
+    "Reading": "Nǐ qù nǎr?",
+    "Translation": "Bạn đi đâu?",
+    "Goal": "Nói rằng bạn đi đến cửa hàng.",
+    "Options": [
+      "我去商店",
+      "我在商店",
+      "我去学校"
+    ],
+    "Note": "去 nói về điểm đến. 在 nói về nơi bạn đang ở."
+  },
+  {
+    "Scene": "Ở cửa hàng",
+    "Line": "这个多少钱",
+    "Reading": "Zhège duōshao qián?",
+    "Translation": "Cái này bao nhiêu tiền?",
+    "Goal": "Đọc giá 12 tệ cho bạn nghe.",
+    "Options": [
+      "十两块",
+      "二十块",
+      "二块"
+    ],
+    "Note": "十二 là mười cộng hai. 二十 là hai chục."
+  },
+  {
+    "Scene": "Chia tay",
+    "Line": "再见",
+    "Reading": "Zàijiàn!",
+    "Translation": "Tạm biệt!",
+    "Goal": "Hẹn gặp lại người bạn mới.",
+    "Options": [
+      "再见",
+      "你好",
+      "没关系"
+    ],
+    "Note": "再 là lại, 见 là gặp. 再见 dùng khi tạm biệt."
+  }
+]

@@ -1,0 +1,16 @@
+Hanzi Quest 0.1
+
+Dữ liệu nét trong Strokes là các tệp JSON trích nguyên bản từ hanzi-writer-data 2.0.1
+https://github.com/chanind/hanzi-writer-data
+Nguồn Make Me a Hanzi, https://github.com/skishore/makemeahanzi
+Copyright (C) 1999 Arphic Technology Co., Ltd. Xem ARPHICPL.TXT.
+
+Nội dung bài học tiếng Việt và các tình huống được soạn riêng cho bản thử nghiệm. Minh họa tạo với OpenAI ImageGen.
+Âm thanh mẫu do Google Translate TTS (zh-CN) tổng hợp từ các từ và câu của ứng dụng để luyện tập cá nhân, không phải thu âm giáo viên hay tài liệu thi. Kiểm tra quyền sử dụng trước khi phát hành rộng rãi.
+Các thư viện dùng trong app
+Microsoft.Data.Sqlite https://github.com/dotnet/efcore
+CommunityToolkit.Mvvm https://github.com/CommunityToolkit/dotnet
+NAudio https://github.com/naudio/NAudio
+MahApps.Metro.IconPacks.Lucide https://github.com/MahApps/MahApps.Metro.IconPacks
+Lucide https://github.com/lucide-icons/lucide
+Noto Sans CJK SC Regular, https://github.com/notofonts/noto-cjk, SIL Open Font License 1.1 (Noto-OFL.txt).
